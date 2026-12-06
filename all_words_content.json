@@ -23,5 +23,55 @@
     "word": "to",
     "translation": "到，向，对，给",
     "sentence": "I like to play."
+  },
+  {
+    "word": "the",
+    "translation": "这，那，这些，那些",
+    "sentence": "The hat is big."
+  },
+  {
+    "word": "and",
+    "translation": "和，还有",
+    "sentence": "I have a cat and a dog."
+  },
+  {
+    "word": "name",
+    "translation": "名字",
+    "sentence": "My name is Ambrose."
+  },
+  {
+    "word": "December",
+    "translation": "十二月",
+    "sentence": "It's December now."
+  },
+  {
+    "word": "to",
+    "translation": "到，向，对，给",
+    "sentence": "I like to play."
+  },
+  {
+    "word": "need",
+    "translation": "需要",
+    "sentence": "I need to go now."
+  },
+  {
+    "word": "this",
+    "translation": "这个",
+    "sentence": "This is my sister."
+  },
+  {
+    "word": "help",
+    "translation": "帮忙；帮助",
+    "sentence": "I need someone to help me."
+  },
+  {
+    "word": "little",
+    "translation": "年龄小的；小巧的；数量少的",
+    "sentence": "Evie is a little Elf."
+  },
+  {
+    "word": "who",
+    "translation": "谁",
+    "sentence": "Who can be my helper?"
   }
 ]
